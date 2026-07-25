@@ -1,0 +1,100 @@
+{
+    "drumset": {
+        "x": 352,
+        "y": 618,
+        "width": 393,
+        "height": 402,
+        "alpha": 1.0
+    },
+    "flute": {
+        "x": 1336,
+        "y": -43,
+        "width": 547,
+        "height": 519,
+        "alpha": 1.0
+    },
+    "Guitar": {
+        "x": 764,
+        "y": 68,
+        "width": 379,
+        "height": 408,
+        "alpha": 1.0
+    },
+    "Harmonium": {
+        "x": 1476,
+        "y": 627,
+        "width": 418,
+        "height": 421,
+        "alpha": 1.0
+    },
+    "horizontal_chenda": {
+        "x": -88,
+        "y": 556,
+        "width": 490,
+        "height": 491,
+        "alpha": 1.0
+    },
+    "keyboard": {
+        "x": -41,
+        "y": 299,
+        "width": 482,
+        "height": 391,
+        "alpha": 1.0
+    },
+    "matte_sanam": {
+        "x": 1131,
+        "y": -14,
+        "width": 380,
+        "height": 380,
+        "alpha": 1.0
+    },
+    "mini_chenda": {
+        "x": 230,
+        "y": -24,
+        "width": 378,
+        "height": 409,
+        "alpha": 1.0
+    },
+    "one_side_chenda": {
+        "x": 1529,
+        "y": 271,
+        "width": 390,
+        "height": 450,
+        "alpha": 1.0
+    },
+    "pepe": {
+        "x": 1063,
+        "y": 244,
+        "width": 450,
+        "height": 453,
+        "alpha": 1.0
+    },
+    "piano": {
+        "x": 779,
+        "y": 400,
+        "width": 335,
+        "height": 332,
+        "alpha": 1.0
+    },
+    "tabla": {
+        "x": 1093,
+        "y": 626,
+        "width": 439,
+        "height": 412,
+        "alpha": 1.0
+    },
+    "trumphet": {
+        "x": 297,
+        "y": 282,
+        "width": 465,
+        "height": 467,
+        "alpha": 1.0
+    },
+    "veena": {
+        "x": 745,
+        "y": 633,
+        "width": 373,
+        "height": 385,
+        "alpha": 1.0
+    }
+}
